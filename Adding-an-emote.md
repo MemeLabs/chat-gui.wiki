@@ -1,4 +1,9 @@
 # Animated Emote
+Add transparent file (in .png format) to **assets\emotes\emoticons**
+
+Add emote to **emotes.json**
+
+# Animated Emote
 ## Step 1:
 Go to https://ezgif.com/gif-to-sprite and upload your file
 
