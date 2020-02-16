@@ -1,4 +1,4 @@
-# Animated Emote
+# Static Emote
 Add transparent file (in .png format) to **assets\emotes\emoticons**
 
 Add emote to **emotes.json**
